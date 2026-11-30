@@ -1,13 +1,13 @@
 import Link from "next/link";
-import { Briefcase, FolderGit2, House, Mail, type LucideIcon } from "lucide-react";
+import { Briefcase, FolderGit2, House, Mail, User, type LucideIcon } from "lucide-react";
 import LagosClock from "./LagosClock";
 
 type NavLink = { label: string; href: string; icon: LucideIcon };
 
 const navLinks: NavLink[] = [
-  { label: "Home", href: "/", icon: House },
   { label: "Work", href: "#work", icon: FolderGit2 },
   { label: "Experience", href: "#experience", icon: Briefcase },
+  { label: "About", href: "#about", icon: User },
   { label: "Contact", href: "#contact", icon: Mail },
 ];
 
