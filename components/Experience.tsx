@@ -5,7 +5,7 @@ const Experience = () => {
     <section
       id="experience"
       aria-labelledby="experience-heading"
-      className="scroll-mt-8 border-t border-[#E2E8F0] py-20 sm:py-28"
+      className="scroll-mt-20 sm:scroll-mt-24 border-t border-[#E2E8F0] py-20 sm:py-28"
     >
       <h2 id="experience-heading" className="font-display text-4xl tracking-tight text-[#0F172A] sm:text-5xl">
         Experience

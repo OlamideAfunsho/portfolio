@@ -4,7 +4,7 @@ const Hero = () => {
   return (
     <section
       aria-labelledby="hero-heading"
-      className="flex min-h-[calc(100svh-4.5rem)] flex-col justify-center py-16 text-[#0F172A] sm:min-h-[calc(100svh-6.25rem)]"
+      className="flex min-h-[calc(100svh-3.5rem)] flex-col justify-center py-16 text-[#0F172A] sm:min-h-[calc(100svh-5rem)]"
     >
       <p className="text-[#52525B] motion-safe:animate-fade-up">Hey there,</p>
 
@@ -28,7 +28,7 @@ const Hero = () => {
           <ArrowDown aria-hidden className="size-4" />
         </a>
         <a
-          href="/olamide-afunsho-cv.pdf"
+          href="/olamide_afunsho_software_engineering_cv.pdf"
           className="inline-flex items-center gap-2 rounded-full border border-[#E2E8F0] bg-white px-5 py-2.5 text-sm font-medium text-[#0F172A] transition-colors hover:bg-[#F1F5F9] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F172A]"
         >
           Résumé

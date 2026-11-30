@@ -22,7 +22,7 @@ export const projects: Project[] = [
     stack: ["Next.js", "TypeScript", "React Query", "Drizzle ORM", "PostgreSQL", "Chart.js"],
     links: [
       { label: "Live", href: "https://financeflow-nithub.vercel.app/" },
-      { label: "Code", href: "https://github.com/abbydave/Budget-Tracker" },
+      { label: "Code", href: "https://github.com/OlamideAfunsho/FinanceFlow" },
     ],
     image: {
       src: "/images/work/financeflow.png",
