@@ -12,6 +12,7 @@ const ProjectVisual = ({ project }: { project: Project }) => {
         alt={project.image.alt}
         fill
         sizes="(min-width: 768px) 50vw, 100vw"
+        loading={project.image.eager ? "eager" : "lazy"}
         className="object-cover object-top transition-transform duration-700 ease-out group-hover:scale-[1.02]"
       />
     );

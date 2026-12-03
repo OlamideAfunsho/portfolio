@@ -7,7 +7,11 @@ export type Project = {
   summary: string;
   stack: string[];
   links: ProjectLink[];
-  image?: { src: string; alt: string };
+  image?: { 
+    src: string; 
+    alt: string ;
+    eager?: boolean;
+  };
   visual?: "kv-lite-diagram" | "gateway-diagram";
 };
 
@@ -27,6 +31,7 @@ export const projects: Project[] = [
     image: {
       src: "/images/work/financeflow.png",
       alt: "FinanceFlow dashboard showing income, expenses, balance and monthly budget progress",
+      eager: true,
     },
   },
   {
