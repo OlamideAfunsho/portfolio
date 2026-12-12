@@ -32,7 +32,8 @@ export const experience: Experience[] = [
     location: "Remote, United Kingdom",
     period: "Nov 2025 – Jan 2026",
     points: [
-      "Built responsive interfaces and reusable dashboard components with React, Next.js, TypeScript and Tailwind.",
+      "Built an online marketplace for african food vendors, where they can showcase their products, export to buyers in their respective countries.",
+      "Built responsive interfaces and reusable dashboard components with React, TypeScript and Tailwind.",
       "Integrated REST APIs, added validated forms and fixed client-side bugs.",
     ],
   },

@@ -1,8 +1,13 @@
 import Image from "next/image";
+import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import type { Project } from "@/data/projects";
 import KvLiteDiagram from "./KvLiteDiagram";
 import GatewayDiagram from "./GatewayDiagram";
+
+
+const linkClass =
+  "inline-flex items-center gap-1 rounded-sm text-sm font-medium text-[#0F172A] underline decoration-[#CBD5E1] underline-offset-4 transition-colors hover:decoration-[#0F172A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F172A]";
 
 const ProjectVisual = ({ project }: { project: Project }) => {
   if (project.image) {
@@ -59,19 +64,29 @@ const ProjectCard = ({ project }: { project: Project }) => {
       </ul>
 
       <div className="mt-5 flex gap-5">
-        {project.links.map((link) => (
-          <a
-            key={link.label}
-            href={link.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 rounded-sm text-sm font-medium text-[#0F172A] underline decoration-[#CBD5E1] underline-offset-4 transition-colors hover:decoration-[#0F172A] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0F172A]"
-          >
-            {link.label}
-            <span className="sr-only">: {project.name} (opens in a new tab)</span>
-            <ArrowUpRight aria-hidden className="size-3.5" />
-          </a>
-        ))}
+        {project.links.map((link) => {
+          const isInternal = link.href.startsWith("/");
+
+          return isInternal ? (
+            <Link key={link.label} href={link.href} className={linkClass}>
+              {link.label}
+              <span className="sr-only">: {project.name}</span>
+              <ArrowUpRight aria-hidden className="size-3.5" />
+            </Link>
+          ) : (
+            <a
+              key={link.label}
+              href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={linkClass}
+            >
+              {link.label}
+              <span className="sr-only">: {project.name} (opens in a new tab)</span>
+              <ArrowUpRight aria-hidden className="size-3.5" />
+            </a>
+          );
+        })}
       </div>
     </article>
   );

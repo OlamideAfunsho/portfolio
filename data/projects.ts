@@ -39,11 +39,12 @@ export const projects: Project[] = [
     name: "FocusGrid",
     role: "Full-Stack Developer",
     summary:
-      "A productivity app for university students: course-organised tasks, a Pomodoro timer and notes in one place, with secure sign-in and real-time sync.",
+      "A productivity app for university students: course-organised tasks, a study timer and notes in one place, with secure sign-in and your data saved to the cloud.",
     stack: ["Next.js", "TypeScript", "Supabase", "Clerk", "shadcn/ui"],
     links: [
       { label: "Live", href: "https://focus-grid-nine.vercel.app/" },
       { label: "Code", href: "https://github.com/OlamideAfunsho/FocusGrid" },
+      { label: "Case study", href: "/work/focusgrid" },
     ],
     image: {
       src: "/images/work/focusgrid.png",
